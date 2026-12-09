@@ -1,0 +1,381 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f2;
+    color: #333;
+}
+
+/* Side Navigation */
+.sidebar {
+    width: 180px;
+    height: 100%;
+    position: fixed;
+    background-color: #245c42;
+    padding: 25px 15px;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 21px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background-color: #43865f;
+}
+
+/* Main Content */
+main {
+    margin-left: 180px;
+}
+
+/* 1. Transparent Image Text */
+.banner {
+    height: 450px;
+    background-image: url("images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-text {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    max-width: 550px;
+    width: 90%;
+}
+
+.banner-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.banner-text p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #75a878;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #4d8054;
+}
+
+/* General Section */
+.section {
+    padding: 55px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #245c42;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+/* 2. Form on Image */
+.form-section {
+    background-image: url("images/form-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.93);
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-container h2 {
+    color: #245c42;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #245c42;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #43865f;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow {
+    max-width: 750px;
+    height: 350px;
+    margin: 30px auto 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* 5. Profile Card */
+.profile-card {
+    background-color: white;
+    max-width: 320px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.profile-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.profile-card h3 {
+    color: #245c42;
+    margin-bottom: 8px;
+}
+
+.profile-card .role {
+    color: #719477;
+    margin-bottom: 12px;
+}
+
+.social-links {
+    margin-top: 18px;
+}
+
+.social-links a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #43865f;
+    padding: 9px 12px;
+    margin: 4px;
+    border-radius: 5px;
+}
+
+.social-links a:hover {
+    background-color: #245c42;
+}
+
+/* 6. Progress Bar */
+.progress-section {
+    background-color: #e5eee5;
+}
+
+.progress-container {
+    width: 80%;
+    max-width: 500px;
+    height: 30px;
+    background: #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 25px auto;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4caf50;
+    border-radius: 20px;
+    transition: width 0.4s ease-in-out;
+}
+
+#percentage {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.progress-section button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.progress-section button:hover {
+    background: #45a049;
+}
+
+.progress-section button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* 7. Collapsible Section */
+#faq {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    background-color: #245c42;
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.faq-question:hover {
+    background-color: #43865f;
+}
+
+.faq-answer {
+    display: none;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 0 0 5px 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #245c42;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 10px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+        margin: 3px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .banner-text h1 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 40px 20px;
+    }
+
+    .slideshow {
+        height: 250px;
+    }
+
+    .slide {
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .sidebar a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .banner-text h1 {
+        font-size: 23px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+}

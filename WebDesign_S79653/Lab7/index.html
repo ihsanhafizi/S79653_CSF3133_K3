@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <a href="#join">Join Us</a>
+        <a href="#profile">Profile</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="banner">
+            <div class="banner-text">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Small Actions, Big Changes for a Greener Future.</p>
+                <a href="#join" class="btn">Join Our Community</a>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <h2>About EcoKampus</h2>
+            <p>EcoKampus Volunteer Day is an environmental programme
+            that encourages students to protect nature and keep
+            the campus clean. Through this programme, students
+            can participate in activities such as cleaning,
+            recycling and tree planting.
+            </p>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="join" class="form-section">
+            <div class="form-container">
+                <h2>Join Our Volunteer Team</h2>
+                <p>Register now and be part of the change!</p>
+                <form>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                    <label for="activity">Choose Activity</label>
+                    <select id="activity" required>
+                        <option value="">Select an activity</option>
+                        <option>Campus Cleaning</option>
+                        <option>Tree Planting</option>
+                        <option>Recycling Campaign</option>
+                    </select>
+                    <button type="submit">Register Now</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="activities" class="section">
+            <h2>Our Activities</h2>
+            <p>Explore the activities organised by EcoKampus.</p>
+            <div class="slideshow">
+                <img class="slide"
+                     src="cleaning.jpg"
+                     alt="Campus Cleaning">
+                <img class="slide"
+                     src="tree.jpg"
+                     alt="Tree Planting">
+                <img class="slide"
+                     src="recycling.jpg"
+                     alt="Recycling Activity">
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="profile" class="section">
+            <h2>Volunteer Profile</h2>
+            <div class="profile-card">
+                <img src="profile.jpg" alt="Volunteer Profile">
+                <h3>EcoKampus Team</h3>
+                <p class="role">Student Volunteer</p>
+                <p>Passionate about protecting the environment
+                and creating a cleaner, greener campus.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/"
+                       target="_blank">Instagram</a>
+                    <a href="https://www.facebook.com/"
+                       target="_blank">Facebook</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section class="section progress-section">
+        <h2>Progress Bar Example</h2>
+        
+        <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+        </div>
+        
+        <p id="percentage">0%</p>
+        <button id="increase-progress">Increase Progress</button>
+        <button id="reset-progress">Reset</button>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <button class="faq-question">
+                    1. Who can join EcoKampus?
+                </button>
+                <div class="faq-answer">
+                    <p>All university students who are interested
+                    in environmental activities can participate.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    2. What activities are provided?
+                </button>
+                <div class="faq-answer">
+                    <p>Activities include campus cleaning,
+                    tree planting and recycling campaigns.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    3. Do I need previous experience?
+                </button>
+                <div class="faq-answer">
+                    <p>No. Everyone is welcome to join and
+                    contribute to the programme.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
