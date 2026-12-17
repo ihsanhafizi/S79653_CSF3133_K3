@@ -1,0 +1,135 @@
+:root {
+    --green: #879B83;
+    --dark: #343C34;
+    --cream: #F7F6F0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+}
+
+p { 
+    line-height: 1.6; 
+    color: #737B70; }
+
+.navbar, .hero, .contact-section, .product-card {
+    background: var(--cream);
+}
+
+.navbar { 
+    padding: 18px 0; 
+}
+
+.navbar-brand, h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar-brand { 
+    font-size: 26px; 
+    font-weight: bold; 
+}
+.navbar-brand span, footer span, .hero em, .nav-link.active {
+    color: var(--green) !important;
+}
+
+.cart-btn {
+    border: 1px solid var(--green);
+    border-radius: 25px;
+    color: var(--green);
+    padding: 8px 20px;
+}
+
+.hero { 
+    padding: 70px 0; 
+}
+.hero h1 { 
+    font-size: 48px; line-height: 1.2; 
+}
+
+.hero-img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.main-btn, .btn-primary {
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 22px;
+}
+
+.main-btn:hover, .btn-primary:hover {
+    background: #6D826A;
+    color: white;
+}
+
+.products-section { 
+    padding-top: 70px; 
+}
+.section-heading { 
+    text-align: center; margin-bottom: 40px; 
+}
+
+.product-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #343c3415;
+}
+
+.card-img-top { 
+    height: 230px; 
+    object-fit: cover; 
+}
+.product-card .card-body { 
+    padding: 20px; 
+}
+
+.product-label {
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.add-btn {
+    background: #E5EBDD;
+    color: #53664F;
+    border: none;
+    border-radius: 20px;
+}
+
+.add-btn:hover { 
+    background: var(--green); 
+    color: white; 
+}
+
+.contact-section {
+    padding: 35px;
+    margin: 75px 0;
+    border-radius: 16px;
+}
+
+.form-control { 
+    border-radius: 8px; 
+    padding: 10px; 
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p { 
+    color: #D5DBD1; 
+}
